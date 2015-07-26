@@ -1,5 +1,3 @@
-## Configuration
-
 The configuration of Rasparmony should be prety easy. First, you need to configure your remotes codes on lirc and then start Rasparmony and redirect to `Configuration` section, after that add your remotes or macros via the UI and save it. The UI will create a file `config.json` with the proper configuration.
 
 If you anyway want to configure Rasparmony via file, please check the format below:
